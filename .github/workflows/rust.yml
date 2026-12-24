@@ -14,7 +14,7 @@ concurrency:
 jobs:
   check:
     name: Final safety
-    runs-on: ubuntu-latest
+    runs-on: blacksmith-4vcpu-ubuntu-2404
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
@@ -39,7 +39,7 @@ jobs:
     # Compiles and installs the real installer script around a stand-in game,
     # so an installer error shows up here instead of after the release merge.
     name: Windows installer
-    runs-on: windows-2025
+    runs-on: blacksmith-4vcpu-windows-2025
     timeout-minutes: 10
     defaults:
       run:
